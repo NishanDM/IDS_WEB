@@ -1,0 +1,43 @@
+import React from "react";
+
+const PaymentMethods: React.FC = () => {
+  return (
+    <div className="flex gap-2 mt-4 items-center">
+      {/* Visa */}
+      <img
+        src="https://logos-world.net/wp-content/uploads/2020/06/Visa-Logo-1992.png"
+        alt="Visa"
+        className="h-10 sm:h-8 w-auto object-contain"
+      />
+
+      {/* MasterCard */}
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/2560px-Mastercard-logo.svg.png"
+        alt="MasterCard"
+        className="h-10 sm:h-8 w-auto object-contain"
+      />
+
+      {/* American Express */}
+      <img
+        src="https://logos-world.net/wp-content/uploads/2020/11/American-Express-Logo.png"
+        alt="American Express"
+        className="h-10 sm:h-8 w-auto object-contain"
+      />
+
+      {/* KOKO */}
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK2Ahl7yU4JKPhUb6N3pBAOVFdRBbbHT4hEQ&s"
+        alt="KOKO"
+        className="h-10 sm:h-8 w-auto object-contain"
+      />
+      {/* Bank-Transfer */}
+      <img
+        src="data:image/png;base64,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"
+        alt="Bank_Transfer"
+        className="h-10 sm:h-8 w-auto object-contain"
+      />
+    </div>
+  );
+};
+
+export default PaymentMethods;
